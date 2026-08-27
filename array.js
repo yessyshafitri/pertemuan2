@@ -1,0 +1,5 @@
+const apa = []
+const apaString = ["sai", "ssi", "sisi"]
+const apaNumber = [1, 2, 3, 4, 5]
+const apaObject = [{}, {}, {}]
+const apaCampuran = ["sai", 1, {}, true]
